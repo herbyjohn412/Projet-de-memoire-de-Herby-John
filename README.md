@@ -1,6 +1,6 @@
 # Optimisation des machines à vecteurs de support (SVM)
 
-Programmes du mémoire de licence en mathématiques de Herby-John Jean Louis
+Programmes du mémoire de licence en mathématiques de Herby-John JEAN LOUIS
 (École Normale Supérieure, Université d'État d'Haïti).
 
 ## Organisation
