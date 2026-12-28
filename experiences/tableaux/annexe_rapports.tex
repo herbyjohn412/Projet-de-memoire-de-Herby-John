@@ -1,0 +1,25 @@
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Modèle & Classe & Précision (\%) & Rappel (\%) & F1-score (\%) & Effectif \\
+\midrule
+SVM linéaire, $C=1$ & $-1$ & $\phantom{0}94{,}74$ & $100{,}00$ & $97{,}30$ & $\phantom{0}72$ \\
+ & $+1$ & $100{,}00$ & $\phantom{0}90{,}48$ & $95{,}00$ & $\phantom{0}42$ \\
+ & macro & $\phantom{0}97{,}37$ & $\phantom{0}95{,}24$ & $96{,}15$ & $114$ \\
+\midrule
+Trois SVM retenus & $-1$ & $\phantom{0}97{,}30$ & $100{,}00$ & $98{,}63$ & $\phantom{0}72$ \\
+ & $+1$ & $100{,}00$ & $\phantom{0}95{,}24$ & $97{,}56$ & $\phantom{0}42$ \\
+ & macro & $\phantom{0}98{,}65$ & $\phantom{0}97{,}62$ & $98{,}10$ & $114$ \\
+\midrule
+SVM polynomial, $r=0$ & $-1$ & $\phantom{0}92{,}31$ & $100{,}00$ & $96{,}00$ & $\phantom{0}72$ \\
+ & $+1$ & $100{,}00$ & $\phantom{0}85{,}71$ & $92{,}31$ & $\phantom{0}42$ \\
+ & macro & $\phantom{0}96{,}15$ & $\phantom{0}92{,}86$ & $94{,}15$ & $114$ \\
+\midrule
+Régression logistique & $-1$ & $\phantom{0}95{,}95$ & $\phantom{0}98{,}61$ & $97{,}26$ & $\phantom{0}72$ \\
+ & $+1$ & $\phantom{0}97{,}50$ & $\phantom{0}92{,}86$ & $95{,}12$ & $\phantom{0}42$ \\
+ & macro & $\phantom{0}96{,}72$ & $\phantom{0}95{,}73$ & $96{,}19$ & $114$ \\
+\midrule
+KNN, $k=5$ & $-1$ & $\phantom{0}94{,}67$ & $\phantom{0}98{,}61$ & $96{,}60$ & $\phantom{0}72$ \\
+ & $+1$ & $\phantom{0}97{,}44$ & $\phantom{0}90{,}48$ & $93{,}83$ & $\phantom{0}42$ \\
+ & macro & $\phantom{0}96{,}05$ & $\phantom{0}94{,}54$ & $95{,}21$ & $114$ \\
+\bottomrule
+\end{tabular}
